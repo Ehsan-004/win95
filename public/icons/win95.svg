@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- پس‌زمینه مربعی دسکتاپ -->
+  <rect width="100" height="100" rx="16" fill="#008080" />
+  
+  <!-- کادر و لبه ویندوز ۹۵ -->
+  <rect x="4" y="4" width="92" height="92" rx="12" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity="0.4" />
+
+  <!-- پرچم چهاررنگ ویندوز ۹۵ -->
+  <g transform="translate(18, 18) scale(0.64)">
+    <!-- قطعه قرمز -->
+    <path d="M5,10 C20,5 35,15 50,10 L50,45 C35,50 20,40 5,45 Z" fill="#ff2a00" />
+    <!-- قطعه سبز -->
+    <path d="M55,8 C70,3 85,13 95,8 L95,43 C85,48 70,38 55,43 Z" fill="#43b02a" />
+    <!-- قطعه آبی -->
+    <path d="M5,50 C20,45 35,55 50,50 L50,85 C35,90 20,80 5,85 Z" fill="#0085d7" />
+    <!-- قطعه زرد -->
+    <path d="M55,48 C70,43 85,53 95,48 L95,83 C85,88 70,78 55,83 Z" fill="#ffb900" />
+    
+    <!-- پیکسل‌های نوستالژیک دنباله پرچم -->
+    <rect x="98" y="16" width="3" height="3" fill="#43b02a" />
+    <rect x="103" y="24" width="4" height="4" fill="#43b02a" />
+    <rect x="98" y="56" width="3" height="3" fill="#ffb900" />
+    <rect x="103" y="66" width="4" height="4" fill="#ffb900" />
+  </g>
+</svg>

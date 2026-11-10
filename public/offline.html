@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Windows 95 - آفلاین</title>
+  <style>
+    body {
+      background-color: #008080;
+      font-family: Tahoma, Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      user-select: none;
+    }
+    .win-box {
+      background: #c0c0c0;
+      border-top: 2px solid #fff;
+      border-left: 2px solid #fff;
+      border-right: 2px solid #000;
+      border-bottom: 2px solid #000;
+      padding: 3px;
+      width: 380px;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    }
+    .title-bar {
+      background: linear-gradient(90deg, #000080, #1084d0);
+      color: white;
+      padding: 3px 6px;
+      font-size: 13px;
+      font-weight: bold;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .content {
+      padding: 16px;
+      text-align: center;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+    .btn {
+      background: #c0c0c0;
+      border-top: 2px solid #fff;
+      border-left: 2px solid #fff;
+      border-right: 2px solid #000;
+      border-bottom: 2px solid #000;
+      padding: 4px 16px;
+      cursor: pointer;
+      font-size: 12px;
+      margin-top: 10px;
+    }
+    .btn:active {
+      border-top: 2px solid #000;
+      border-left: 2px solid #000;
+      border-right: 2px solid #fff;
+      border-bottom: 2px solid #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="win-box">
+    <div class="title-bar">
+      <span>Windows 95 - اتصال شبکه</span>
+      <span>✕</span>
+    </div>
+    <div class="content">
+      <div style="font-size: 32px; margin-bottom: 8px;">🔌</div>
+      <strong>شما در حالت آفلاین هستید!</strong>
+      <p>ارتباط با اینترنت برقرار نیست، اما برنامه‌های محلی، فایل‌سیستم و کدهای ذخیره شده در مرورگر همچنان در دسترس هستند.</p>
+      <button class="btn" onclick="window.location.reload()">تلاش مجدد (Retry)</button>
+    </div>
+  </div>
+</body>
+</html>
