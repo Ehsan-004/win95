@@ -1,26 +1,68 @@
 @import "tailwindcss";
 
+@theme {
+  --color-win-bg: #c0c0c0;
+  --color-win-desktop: #008080;
+  --color-win-navy: #000080;
+  --color-win-navy-light: #1084d0;
+  --color-win-gray-dark: #808080;
+  --color-win-gray-light: #dfdfdf;
+  --color-win-black: #000000;
+  --color-win-white: #ffffff;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --win-bg: #c0c0c0;
+  --win-desktop: #008080;
+  --win-navy: #000080;
+  --win-navy-light: #1084d0;
+  --win-gray-dark: #808080;
+  --win-gray-light: #dfdfdf;
+  --win-black: #000000;
+  --win-white: #ffffff;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--win-desktop);
+  color: var(--win-black);
+  user-select: none;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* یوتیلیتی‌های اختصاصی ویندوز ۹۵ در Tailwind v4 */
+@utility win-outset {
+  border-top: 2px solid var(--win-white);
+  border-left: 2px solid var(--win-white);
+  border-right: 2px solid var(--win-black);
+  border-bottom: 2px solid var(--win-black);
+  box-shadow: 
+    inset 1px 1px 0px var(--win-gray-light), 
+    inset -1px -1px 0px var(--win-gray-dark);
+}
+
+@utility win-inset {
+  border-top: 2px solid var(--win-gray-dark);
+  border-left: 2px solid var(--win-gray-dark);
+  border-right: 2px solid var(--win-white);
+  border-bottom: 2px solid var(--win-white);
+  box-shadow: 
+    inset 1px 1px 0px var(--win-black), 
+    inset -1px -1px 0px var(--win-gray-light);
+}
+
+@utility win-titlebar-active {
+  background: linear-gradient(90deg, #000080, #1084d0);
+  color: #ffffff;
+}
+
+@utility win-titlebar-inactive {
+  background-color: #808080;
+  color: #dfdfdf;
 }
